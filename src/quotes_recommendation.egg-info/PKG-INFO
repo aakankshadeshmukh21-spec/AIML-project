@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: quotes-recommendation
+Version: 1.0.0
+Summary: A Python project for recommending quotes using AI/ML and NLP.
+Author: Your Name
+Requires-Dist: nltk==3.8.1
+Dynamic: author
+Dynamic: requires-dist
+Dynamic: summary
